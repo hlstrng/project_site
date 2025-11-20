@@ -1,0 +1,75 @@
+<html>
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+        <title>Отзыв об Алгоритмике</title>
+    </head>
+    <body style="background-color: #8D30B9; font-family: montserrat; color: white; font-size:20px">
+        <header> 
+            <!-- у меня не работает адекватно артрибут "style="background-color:..." для header, логотип по размерам выглядит больше шапки, а я так не хочу" -->
+            <p align="right" >
+                <img src="https://i.ibb.co/N2JxjBjy/Group-1.png" height="50px" align="left"/>
+                <a href="#courses" style="text-decoration: none;color:white">Наши курсы</a>
+                <a href="#feedback" style="text-decoration: none;color:white">Отзывы</a>
+            </p>
+        </header>
+        <main>
+            <h1 align="center" style="font-size:50px">Алгоритмика</h1>
+            <h2 align="center" style="font-size:30px">О нас</h2>
+            <table align="center" width="600"><tr><td><p>Школа программирования «Алгоритмика» — это международная образовательная платформа, созданная для того, чтобы сделать обучение современным digital-навыкам простым, увлекательным и доступным для детей и подростков. Занятия строятся вокруг практики: ученики создают свои игры, мультфильмы, сайты и приложения, изучая программирование через реальные проекты. В школе используются авторские методики, визуальные среды и адаптивные курсы, которые позволяют каждому ученику двигаться в собственном темпе и получать поддержку опытных преподавателей.</p>
+            <p>Для родителей «Алгоритмика» — это возможность дать ребенку востребованные навыки будущего в безопасной и мотивирующей среде. Курсы разделены по возрастам и уровням подготовки, а формат обучения — онлайн или офлайн — можно подобрать под расписание семьи. На сайте доступны подробные описания программ, примеры ученических проектов и возможность записаться на пробное занятие, чтобы познакомиться с подходом школы и понять, подойдет ли обучение именно вашему ребенку.</p></td></tr></table>
+            <h2 id="courses" align="center" style="font-size:30px">Наши курсы</h2>
+            <table style="border: 1px solid white; border-collapse: collapse" align="center" width="600">
+                <tr>
+                    <td style="background-color:#f09684; border: 1px solid white" align="center"><img src="https://i.ibb.co/y29xXwY/unnamed-2.png" height="40px"/></td>
+                    <td align="center" style="border: 1px solid white">Графический Дизайн</td>
+                    <td style="border: 1px solid white" height="150px">Изучение основ дизайна, обучение профессиональным навыкам дизайнера 21 века, освоение программ для создания контента разных видов</td>
+                </tr>
+                <tr>
+                    <td align="center" style="background-color:#8e97fa; border: 1px solid white"><img src="https://i.ibb.co/xtJrqCYx/unnamed-1.png" height="40px"/></td>
+                    <td align="center" style="border: 1px solid white">Искусственный Интеллект</td>
+                    <td style="border: 1px solid white" height="150px">Изучение основ работы нейросетей, изучение нейросетей различных видов</td>
+                </tr>
+                <tr>
+                    <td align="center" style="background-color:#88bd94; border: 1px solid white"><img src="https://i.ibb.co/ffzMxZN/unnamed.png" height="40px"/></td>
+                    <td align="center" style="border: 1px solid white">Python Start</td>
+                    <td style="border: 1px solid white" height="150px">Основы языка программирования Python, написание первых программ, изкучение логики программирования</td>
+                </tr>
+            </table>
+            <h2 style="font-size:30px" id="feedback" align="center">Оставьте отзыв</h2>
+            <form>
+                <table align="center" width="600">
+                    <tr>
+                        <td>
+                            <p align="center"><label>ФИО</label><br>
+                            <input type="text"></p>
+                        </td>
+                        <td>
+                           <p align="center"><label>Возраст</label><br>
+                            <input type="number"></p> 
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <p align="center"><label>Почта</label><br>
+                            <input type="email"></p>
+                        </td>
+                        <td>
+                            <p align="center"><label>Телефон</label><br>
+                            <input type="tel"></p>
+                        </td>
+                    </tr>
+                </table>
+                <p align="center"><label>Оценка</label><br>
+                <input type="range" min="0" max="10"></p>
+                <p align="center"><label>Расскажите подробнее</label><br>
+                <textarea rows="5" align="center" cols="62"></textarea></p>
+                <p align="center"><input type="submit"></p>
+            </form>
+        </main>
+        <footer style="background-color:#46185c">
+            <p align="right" style="font-size:20px">Контактная информация:</p>
+            <p align="right" style="font-size:15px"><img src="https://i.ibb.co/twt0SGNv/location.png" height="15"/> г. Екатеринсити, ул. Сухогвоздева, 41</p>
+            <p align="right" style="font-size:15px"><img src="https://i.ibb.co/G4WDccj4/phone-call.png" height="15"/> +7 (987) 654 89-98</p>
+        </footer>
+    </body>
+</html>
